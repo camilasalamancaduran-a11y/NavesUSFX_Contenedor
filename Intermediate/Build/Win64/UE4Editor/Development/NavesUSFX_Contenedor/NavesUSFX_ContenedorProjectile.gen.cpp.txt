@@ -1,0 +1,5 @@
+D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Contenedor\Definitions.NavesUSFX_Contenedor.h
+D:\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+D:\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Source\NavesUSFX_Contenedor/NavesUSFX_ContenedorProjectile.h
+D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX_Contenedor\NavesUSFX_ContenedorProjectile.generated.h

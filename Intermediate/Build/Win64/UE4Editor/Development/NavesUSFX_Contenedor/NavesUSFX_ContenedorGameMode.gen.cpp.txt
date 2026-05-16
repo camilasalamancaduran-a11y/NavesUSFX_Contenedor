@@ -1,0 +1,9 @@
+D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Contenedor\Definitions.NavesUSFX_Contenedor.h
+D:\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+D:\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Source\NavesUSFX_Contenedor/NavesUSFX_ContenedorGameMode.h
+D:\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/GameModeBase.h
+D:\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Engine/ServerStatReplicator.h
+D:\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\ServerStatReplicator.generated.h
+D:\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameModeBase.generated.h
+D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX_Contenedor\NavesUSFX_ContenedorGameMode.generated.h

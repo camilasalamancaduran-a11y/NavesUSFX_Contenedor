@@ -1,0 +1,21 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UE4Editor-NavesUSFX_Contenedor-6002.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\NavesUSFX_ContenedorEditor\Development\Engine\SharedPCH.Engine.ShadowErrors.h.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Contenedor\Nave.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Contenedor\NavesUSFX_Contenedor.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Contenedor\NavesUSFX_ContenedorGameMode.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Contenedor\NavesUSFX_ContenedorPawn.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Contenedor\NavesUSFX_ContenedorProjectile.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Contenedor\Nave.gen.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Contenedor\NavesUSFX_Contenedor.init.gen.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Contenedor\NavesUSFX_ContenedorGameMode.gen.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Contenedor\NavesUSFX_ContenedorPawn.gen.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Contenedor\NavesUSFX_ContenedorProjectile.gen.cpp.obj"
+"D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Contenedor\Default.rc2.res"
+/OUT:"D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Contenedor\UE4Editor-NavesUSFX_Contenedor-6002.lib"

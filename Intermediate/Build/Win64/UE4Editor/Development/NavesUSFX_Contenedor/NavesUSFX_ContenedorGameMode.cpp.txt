@@ -1,0 +1,15 @@
+D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Development\NavesUSFX_Contenedor\Definitions.NavesUSFX_Contenedor.h
+D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Source\NavesUSFX_Contenedor\NavesUSFX_ContenedorGameMode.h
+D:\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/GameModeBase.h
+D:\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Engine/ServerStatReplicator.h
+D:\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\ServerStatReplicator.generated.h
+D:\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameModeBase.generated.h
+D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX_Contenedor\NavesUSFX_ContenedorGameMode.generated.h
+D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Source\NavesUSFX_Contenedor\NavesUSFX_ContenedorPawn.h
+D:\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/Character.h
+D:\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/CharacterMovementReplication.h
+D:\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\CharacterMovementReplication.generated.h
+D:\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/RootMotionSource.h
+D:\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\RootMotionSource.generated.h
+D:\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\Character.generated.h
+D:\Documents\Unreal Projects\NavesUSFX_Contenedor\Intermediate\Build\Win64\UE4Editor\Inc\NavesUSFX_Contenedor\NavesUSFX_ContenedorPawn.generated.h
